@@ -1,0 +1,21 @@
+[
+{
+  "model": "courses.user",
+  "pk": 1,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$XaT5QUy4j0Zt9z0wTxkeiW$IJToTqxHvNN5nzb3NsIvd8ol0pQzCeBVsPx9XDX2oDM=",
+    "last_login": null,
+    "is_superuser": true,
+    "username": "sabrinaskaa",
+    "first_name": "",
+    "last_name": "",
+    "email": "sabrinaaska.works@gmail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-04-06T14:01:42.760Z",
+    "role": "student",
+    "groups": [],
+    "user_permissions": []
+  }
+}
+]
